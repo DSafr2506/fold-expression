@@ -1,0 +1,3 @@
+/Users/safroelena/Downloads/hw-tp-05-fold-expression-d_d_s_25/build/CMakeFiles/fold_expression_test.dir
+/Users/safroelena/Downloads/hw-tp-05-fold-expression-d_d_s_25/build/CMakeFiles/edit_cache.dir
+/Users/safroelena/Downloads/hw-tp-05-fold-expression-d_d_s_25/build/CMakeFiles/rebuild_cache.dir
